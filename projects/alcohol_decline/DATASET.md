@@ -63,6 +63,10 @@ Added later: `brfss_person_YEAR.parquet` (person files 2019-2025, codes as CDC's
 - **Garmin and Strava.** No state-by-year series was located; not searched exhaustively.
 - **Hemp THC rules, medical marijuana dates, county and border data.** Not collected yet.
 
+## Advisory test (Study 08-A, 2026-12-23)
+
+Local news coverage of the January 2025 Surgeon General advisory against drinking by state. Order: advisory_news.py 20250103 20250112 1 news_post.parquet (4.9 GB streamed, not kept), advisory_cells.py, advisory_power.py, advisory_exposure.py, advisory_test.py. Plan: advisory_plan.md. Result: findings_advisory.md. Experiment draft: advisory_rct_protocol.md.
+
 ## Raw source URLs
 
 - NIAAA: https://www.niaaa.nih.gov/publications/surveillance-reports (`pcyr1970-2024_final.txt`)

@@ -34,6 +34,12 @@ Part of the fall in sales is the pandemic jump wearing off. The fall in who drin
 
 ![Synthetic control estimates for marijuana store openings](projects/alcohol_decline/charts/09_marijuana_stores.png)
 
+## Did the Surgeon General's cancer warning matter?
+
+These data cannot tell. After the January 2025 advisory on alcohol and cancer, the share of adults who knew of the link rose from 40% to 56% (Annenberg surveys). But local outlets nearly everywhere ran the same stories on the same two days, so there were no real high- and low-coverage places to compare. States with more coverage saw a 0.1-point larger fall in the share who drink, well within the margin (-0.5 to +0.3).
+
+That is not evidence of no effect: this test cannot see a nationwide one. The rules for passing or failing were [written down first](projects/alcohol_decline/advisory_plan.md), and the test failed them. A [randomised experiment](projects/alcohol_decline/advisory_rct_protocol.md) is drafted but not started.
+
 ## Limits
 
 - Most of the evidence is correlation, not proof. The causes overlap, so their shares cannot be added up.
@@ -49,6 +55,7 @@ Part of the fall in sales is the pandemic jump wearing off. The fall in who drin
 |---|---|
 | Who is drinking less | [findings_who_drinks_less.md](projects/alcohol_decline/findings_who_drinks_less.md) |
 | Beliefs about harm | [findings_beliefs.md](projects/alcohol_decline/findings_beliefs.md) |
+| Surgeon General's alcohol and cancer advisory | [findings_advisory.md](projects/alcohol_decline/findings_advisory.md) |
 | GLP-1 drugs | [findings_glp1_v2.md](projects/alcohol_decline/findings_glp1_v2.md) |
 | Marijuana stores: before and after | [findings_cannabis_did.md](projects/alcohol_decline/findings_cannabis_did.md) |
 | Marijuana stores: synthetic control | [findings_synthetic_control.md](projects/alcohol_decline/findings_synthetic_control.md) |
@@ -74,4 +81,4 @@ The full analysis also needs about 1.2 GB of survey files that are not included.
 
 ## Sources
 
-CDC, NIAAA, SAMHSA, BLS, BEA, Census, Medicaid and the National Cancer Institute (public data); Gallup, KFF and published studies (figures quoted with links in the findings); marijuana dates from [Wikipedia](https://en.wikipedia.org/wiki/Template:US_cannabis_legalization_table) (CC BY-SA). The analysis was done with Claude Code.
+CDC, NIAAA, SAMHSA, BLS, BEA, Census, Medicaid and the National Cancer Institute (public data); GDELT and the [Local News Dataset](https://github.com/yinleon/LocalNewsDataset) (news coverage); Gallup, Annenberg, KFF and published studies (figures quoted with links in the findings); marijuana dates from [Wikipedia](https://en.wikipedia.org/wiki/Template:US_cannabis_legalization_table) (CC BY-SA). The analysis was done with Claude Code.

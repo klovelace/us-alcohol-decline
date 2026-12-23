@@ -5,7 +5,7 @@
 ## What fits
 - **Timing:** Gallup, "moderate drinking is bad for health": 28% (2018), 39 (2023), 45 (2024), 53 (2025), 51 (2026). Share who drink: 62 (2023), 58, 54, 54 (2026). Both moved in 2023-25 and both levelled off in 2026.
 - **Age:** belief among 18-34s rose from 34% (2018) to 65% (2024); 55+ was roughly flat to 2023 and stood at 39% in 2024. Share who drink, CDC 2021-25: 18-34 -5.1 points, 35-54 -4.0, 55+ -1.1.
-- **Surgeon General advisory, 3 Jan 2025:** awareness of the cancer link went from 40% (Sept 2024) to 56% (Feb 2025), Annenberg. In CDC data the autumn-to-spring fall in drinking was 2.8 points that winter, 1.6 more than the 2021-24 average (spread of those winters 0.8). The CDC form also changes each January, so this is suggestive only.
+- **Surgeon General advisory, 3 Jan 2025:** awareness of the cancer link went from 40% (Sept 2024) to 56% (Feb 2025), Annenberg. In CDC data the autumn-to-spring fall in drinking was 2.8 points that winter, 1.6 more than the 2021-24 average (spread of those winters 0.8). The CDC form also changes each January, so this is suggestive only. Follow-up test by local news coverage: findings_advisory.md (cannot tell; local coverage was too uniform).
 
 ## What does not fit
 - **Belief rose 11 points from 2018 to 2023 with little change in Gallup's drinking rate** (63 to 62).
